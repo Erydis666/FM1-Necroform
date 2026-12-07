@@ -1,4 +1,4 @@
-# FM1 Operator Overview
+# FM1-Necroform ver. Operator Overview
 
 An application-only firmware for the FM-1. Press SEQ from Home or the Editor to open the Operator Overview. Press SEQ again to return.
 
