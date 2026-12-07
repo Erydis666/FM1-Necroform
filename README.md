@@ -3,9 +3,13 @@
 An application-only firmware for the FM-1.
 
 BASIC USAGE GUIDE:
+
 HOME button takes you to home screen.
+
 FX opens effects menu. Press SAVE to retain current effects settings. On the Echo effect screen it saves the preset (every preset saves its own echo; reverb and chorus are global.)
+
 SEQ opens Operator Overview. Handy for building the algorithm. You might want to start here after creating a new patch.
+
 EDIT opens edit menu. Knob 4 jumps through parameter categories. REC initializes patch, SAVE saves patch, GLO recalls last saved patch. Mod matrix is in MODULATIONS category. To use a new patch slot, change the patch slot in the editor and press save. It does not ask confirmation for overwrites! Beware.
 
 If you want to upload PCM and reverb impulse responses, download FM1-Necroform.zip from this main page, then go to Releases and download the graphical tools and install them to the unzipped files' "outputs" folder.
